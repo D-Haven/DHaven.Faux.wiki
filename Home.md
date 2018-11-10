@@ -1,13 +1,5 @@
-Lots to write about here.
+DHaven.Faux has most of the stuff I want right now, including Hystrix and Discovery support.  I need to figure out how to handle the build integration since I have dependencies so that we can make it even easier to integrate with your projects.
 
-Can you use this library for real work?  It's still pretty limited, but to call simple JSON web services, it will work just fine.
+Currently, DHaven.Faux will be happy to generate your implementations at initialization time, or use the implementations you generated yourself using FauxGen.  Both projects are available in NuGet, so please take advantage of the project yourself.
 
-There's a lot of work to do on this like:
-
-* Get Discovery actually working
-* Handle Stream as a [Body] type
-* Handle support for [RequestParameter]
-* Handle support for [RequestHeader]
-* Testing
-
-etc.
+I am keenly interested in any bug reports, and any help to make this project even better.  In the mean time if you don't see much going on here, it's because I'm working on another project to demonstrate its use and explore microservice architecture using primarily DotNet services with some of the NetFlix infrastructure.
